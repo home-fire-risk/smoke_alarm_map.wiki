@@ -10,3 +10,7 @@
 		- [github repo](https://github.com/enigma-io/smoke-signals-model), which including a [paper](https://github.com/enigma-io/smoke-signals-model/blob/master/paper/smoke-alarm-risk.pdf) with more details.
 
 - Red Cross [ESRI map](http://arc-nhq-gis.maps.arcgis.com/home/webmap/viewer.html?webmap=0e6044f83c5d4248bb020f364e8f8490)
+
+## Design
+- [Red Cross brand standards](http://www.redcross.org/about-us/media-resources/logo/brand-standards)
+- [Red Cross brand identity](http://www.redcross.org/images/MEDIA_CustomProductCatalog/m6440103_BrandPoster.pdf)
